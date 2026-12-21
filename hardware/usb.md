@@ -4,4 +4,4 @@
 
 |Command|Administration Usage|Troubleshooting Usage|
 |:-|:-|:-|
-|\`lsusb\`|List USB devices|Check if a usb is identified correctly|
+|`lsusb`|List USB devices|Check if a usb is identified correctly|
