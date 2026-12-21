@@ -4,4 +4,4 @@
 
 |Command|Administration Usage|Troubleshooting Usage|
 |:-|:-|:-|
-|\`lshw\`|Get full devices list|Check if device is identified correctly|
+|`lshw`|Get full devices list|Check if device is identified correctly|
