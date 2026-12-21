@@ -4,4 +4,4 @@
 
 |Command|Administration Usage|Troubleshooting Usage|
 |:-|:-|:-|
-|\`dmidecode\`|Get BIOS, motherboard, RAM... hardware information|Check BIOS information, hardware specification and firmware parameter|
+|`dmidecode`|Get BIOS, motherboard, RAM... hardware information|Check BIOS information, hardware specification and firmware parameter|
