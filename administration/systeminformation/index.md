@@ -7,11 +7,6 @@
 |`uname`|Check Kernel version and arch|Check if the kernel version is relyable with error or drive compability|
 |`hostnamectl`|Manager hostname, system PC information|Check if hostname is abnormal|
 |`lsb_release`|Check distribution and version|Judge software compability problem|
-|`lscpu`|List CPU arch, cores and model|Examine CPU topology, virtualization support and abnormal parameters|
-|`lshw`|Get full devices list|Check if device is identified correctly|
-|`lspci`|List PCI/PCIe devices|Check if a pci device missing or drive abnormal bind|
-|`lsusb`|List USB devices|Check if a usb is identified correctly|
-|`dmidecode`|Get BIOS, motherboard, RAM... hardware information|Check BIOS information, hardware specification and firmware parameter|
 |`lsdev`|Check system modules and it's resources allocation|Support checking device resources allocation problem|
 
 ## 2. Device & Storage Management
@@ -31,7 +26,6 @@
 |Command|Administration Usage|Troubleshooting Usage|
 |:-|:-|:-|
 |`lsmod`|List currently loaded kernel modules|Check if required driver modules are loaded|
-|`lsmem`|Inspect memory blocks and their online/offline status|Diagnose memory hotplug and memory block status problems|
 |`free`|Monitor RAM and Swap usage|Diagnose memory pressure and abnormal Swap usage|
 |`vmstat`|Monitor memory, processes, CPU and I/O statistics|Analyze memory pressure, CPU waiting and system performance problems|
 |`dmesg`|Inspect kernel messages and hardware initialization information|Diagnose driver, hardware and kernel errors|
@@ -44,3 +38,6 @@
 |:-|:-|:-|
 |`iostat`|Monitor CPU and storage I/O performance|Identify disk I/O latency and throughput bottlenecks|
 |`mpstat`|Monitor CPU utilization across individual cores|Identify abnormal CPU utilization and uneven core workloads|
+## 5. Hardware Information
+
+Hardware inventory and hardware-specific command references have been moved to [Hardware](../../hardware/index.md).
