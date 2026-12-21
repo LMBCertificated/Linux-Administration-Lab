@@ -4,4 +4,4 @@
 
 |Command|Administration Usage|Troubleshooting Usage|
 |:-|:-|:-|
-|\`lspci\`|List PCI/PCIe devices|Check if a pci device missing or drive abnormal bind|
+|`lspci`|List PCI/PCIe devices|Check if a pci device missing or drive abnormal bind|
