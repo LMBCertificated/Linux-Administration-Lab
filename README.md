@@ -10,4 +10,4 @@ This is a repository of my linux studying notes
 
 This project is licensed under the GNU General Public License v3.0 only.
 
-See [LICENSEE](./LICENSE) for the full license text
+See [LICENSE](./LICENSE) for the full license text
