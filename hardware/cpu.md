@@ -4,4 +4,4 @@
 
 |Command|Administration Usage|Troubleshooting Usage|
 |:-|:-|:-|
-|\`lscpu\`|List CPU arch, cores and model|Examine CPU topology, virtualization support and abnormal parameters|
+|`lscpu`|List CPU arch, cores and model|Examine CPU topology, virtualization support and abnormal parameters|
