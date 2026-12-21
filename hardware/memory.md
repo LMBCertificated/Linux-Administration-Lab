@@ -4,4 +4,4 @@
 
 |Command|Administration Usage|Troubleshooting Usage|
 |:-|:-|:-|
-|\`lsmem\`|Inspect memory blocks and their online/offline status|Diagnose memory hotplug and memory block status problems|
+|`lsmem`|Inspect memory blocks and their online/offline status|Diagnose memory hotplug and memory block status problems|
