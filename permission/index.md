@@ -1,9 +1,9 @@
-# Permission Control
+# Permission Control Documentation
 
-This directory contains the Permission Control documentation, split into focused sections:
+## Sections
 
-- [Overview and Permission Model](01-overview-and-model.md)
-- [Permission Categories and Role Definitions](02-categories-and-roles.md)
-- [Permission Validation and Security Policies](03-validation-and-security-policies.md)
-- [Error Handling and Implementation Guidelines](04-error-handling-and-implementation.md)
-- [Future Extensions and Design Principles](05-future-extensions-and-principles.md)
+- [Overview and Design Objectives](01-overview-and-objectives.md)
+- [Permission Model, Roles, and Categories](02-permission-model-roles-and-categories.md)
+- [Role Definitions and Permission Validation](03-role-definitions-and-validation.md)
+- [Security Policies and Error Handling](04-security-policies-and-error-handling.md)
+- [Implementation Guidelines and Future Extensions](05-implementation-and-future-extensions.md)
