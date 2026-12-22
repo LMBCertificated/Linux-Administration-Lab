@@ -1,4 +1,4 @@
-## 4. Role Definitions
+## 1. Role Definitions
 
 The system can define different roles according to its operational requirements.
 
@@ -15,7 +15,7 @@ An Administrator role should not automatically bypass security checks or authori
 
 ---
 
-## 5. Permission Validation
+## 2. Permission Validation
 
 Whenever a user attempts to access a resource or perform an operation, the system must validate the user's permissions.
 
