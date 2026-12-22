@@ -1,24 +1,24 @@
-## 6. Security Policies
+## 1. Security Policies
 
-### 6.1 Default Deny
+### 1.1 Default Deny
 
 The system must deny all operations that have not been explicitly authorized.
 
 Only requests that pass permission validation may proceed.
 
-### 6.2 Principle of Least Privilege
+### 1.2 Principle of Least Privilege
 
 Users should receive only the minimum permissions necessary to perform their responsibilities.
 
 Administrator privileges must not be granted merely for convenience.
 
-### 6.3 Permission Isolation
+### 1.3 Permission Isolation
 
 Appropriate permission boundaries must be maintained between users and roles.
 
 Users must not be able to access resources belonging to other users by manipulating request parameters or identifiers.
 
-### 6.4 Server-Side Validation
+### 1.4 Server-Side Validation
 
 All operations involving protected resources must undergo server-side authorization checks.
 
@@ -31,7 +31,7 @@ This includes, but is not limited to:
 - File access
 - Administrative operations
 
-### 6.5 Permission Change Auditing
+### 1.5 Permission Change Auditing
 
 The system should maintain audit logs for the following activities:
 
@@ -43,7 +43,7 @@ The system should maintain audit logs for the following activities:
 
 ---
 
-## 7. Error Handling
+## 2. Error Handling
 
 The system must handle authorization failures consistently.
 
