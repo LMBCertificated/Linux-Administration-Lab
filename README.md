@@ -4,7 +4,7 @@
 
 ## Overview
 
-This is a repository of my linux studying notes
+This is a repository of my linux studying notes, created by myself and ChatGPT.
 
 ## License
 
