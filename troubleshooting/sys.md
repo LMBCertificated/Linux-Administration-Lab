@@ -1,1 +1,1 @@
-../fhs/sys.md
+kernel/interfaces/sys.md
