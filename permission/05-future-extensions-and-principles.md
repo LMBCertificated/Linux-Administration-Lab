@@ -1,4 +1,4 @@
-## 8. Implementation Guidelines
+## 1. Implementation Guidelines
 
 Developers implementing permission control must follow these guidelines:
 
@@ -12,7 +12,7 @@ Developers implementing permission control must follow these guidelines:
 
 ---
 
-## 9. Future Extensions
+## 2. Future Extensions
 
 Depending on system requirements, the permission control module may be extended with the following capabilities:
 
@@ -25,7 +25,7 @@ Depending on system requirements, the permission control module may be extended 
 
 ---
 
-## 10. Design Principles Summary
+## 3. Design Principles Summary
 
 The permission control module must consistently follow these principles:
 
