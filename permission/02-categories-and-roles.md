@@ -1,10 +1,10 @@
-## 2. Permission Model
+## 1. Permission Model
 
 The system adopts Role-Based Access Control (RBAC) as its primary permission model.
 
 RBAC establishes relationships between users, roles, and permissions instead of assigning individual permissions directly to every user.
 
-### 2.1 Core Components
+### 1.1 Core Components
 
 | Component | Description |
 |---|---|
@@ -13,7 +13,7 @@ RBAC establishes relationships between users, roles, and permissions instead of 
 | Permission | An authorization to perform a specific operation. |
 | Resource | An object or service to which permissions apply. |
 
-### 2.2 Relationships
+### 1.2 Relationships
 
 ```text
 User
@@ -35,7 +35,7 @@ A user can have multiple roles, and a role can contain multiple permissions.
 
 ---
 
-## 3. Permission Categories
+## 2. Permission Categories
 
 System permissions are categorized according to the operations they authorize.
 
