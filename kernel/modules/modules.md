@@ -192,6 +192,44 @@ and update module dependencies:
 sudo depmod -a
 ```
 
+Verify installation:
+
+```bash
+modinfo example
+```
+
+### 3.6 Remove a Module
+
+Unload the module first:
+
+```bash
+sudo modprobe -rv example
+```
+
+Delete the `.ko` file:
+
+```bash
+sudo rm /lib/modules/$(uname -r)/updates/example.ko
+```
+
+and update module dependencies:
+
+```bash
+sudo depmod -a
+```
+
+Verify deletion:
+
+```bash
+modinfo example
+```
+
+If the module have no other installed backup, should see:
+
+```txt
+modinfo: ERROR: Module example not found.
+```
+
 ## 4. Module Dependencies
 
 This is a very interesting part in Linux modules.
