@@ -149,39 +149,29 @@ This is a categorized command list with simple explainations
 
 `lsb_release` - Distribution and version information
 
-
 `lsdev` - Device resources allocation information
-
 
 `udevadm` - Inspect and manage udev devices and rules
 
-
 `vmstat` - Virtual memory and system performance statistics
-
 
 `lsipc` - IPC resources information
 
-
 `lsns` - Linux namespace information
-
 
 `iostat` - CPU and storage I/O statistics
 
-
 `mpstat` - CPU utilization statistics
 
+### Kernel Modules
 
 `modprobe` - Load or remove kernel modules and handle dependencies
 
-
 `insmod` - Insert a kernel module
-
 
 `rmmod` - Remove a kernel module
 
-
 `depmod` - Generate kernel module dependency information
-
 
 `modinfo` - Display kernel module information
 
@@ -241,30 +231,21 @@ This is a categorized command list with simple explainations
 
 `pvs` - Display physical volumes
 
-
 `vgs` - Display volume groups
-
 
 `lvs` - Display logical volumes
 
-
 `pvdisplay` - Detailed physical volume information
-
 
 `vgdisplay` - Detailed volume group information
 
-
 `lvdisplay` - Detailed logical volume information
-
 
 `pvcreate` - Create a physical volume
 
-
 `vgcreate` - Create a volume group
 
-
 `lvcreate` - Create a logical volume
-
 
 `lvextend` - Extend a logical volume
 
@@ -298,7 +279,15 @@ This is a categorized command list with simple explainations
 
 `hostnamectl` - Host name management
 
-`ufw` - Uncomplicated Firewall management
+### Firewall
+
+`ufw` - Ubuntu firewall
+
+`nftables` - Debian firewall
+
+`firewalld` - RHEL firewall
+
+`iptables` - Old Netfiler firewall tool
 
 ## 8. Package Management
 
