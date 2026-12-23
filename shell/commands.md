@@ -47,6 +47,8 @@ This is a categorized command list with simple explainations
 
 `tree` - Directory tree
 
+`install` - Copy files and set attributes or permissions
+
 ## 2. File Content Processing
 
 > Examine, edit and process file contents.
@@ -145,6 +147,44 @@ This is a categorized command list with simple explainations
 
 `dmesg` - Kernel notifications
 
+`lsb_release` - Distribution and version information
+
+
+`lsdev` - Device resources allocation information
+
+
+`udevadm` - Inspect and manage udev devices and rules
+
+
+`vmstat` - Virtual memory and system performance statistics
+
+
+`lsipc` - IPC resources information
+
+
+`lsns` - Linux namespace information
+
+
+`iostat` - CPU and storage I/O statistics
+
+
+`mpstat` - CPU utilization statistics
+
+
+`modprobe` - Load or remove kernel modules and handle dependencies
+
+
+`insmod` - Insert a kernel module
+
+
+`rmmod` - Remove a kernel module
+
+
+`depmod` - Generate kernel module dependency information
+
+
+`modinfo` - Display kernel module information
+
 ## 5. Process Management
 
 > Manage running processes.
@@ -199,6 +239,35 @@ This is a categorized command list with simple explainations
 
 `swapoff` - Disable swap
 
+`pvs` - Display physical volumes
+
+
+`vgs` - Display volume groups
+
+
+`lvs` - Display logical volumes
+
+
+`pvdisplay` - Detailed physical volume information
+
+
+`vgdisplay` - Detailed volume group information
+
+
+`lvdisplay` - Detailed logical volume information
+
+
+`pvcreate` - Create a physical volume
+
+
+`vgcreate` - Create a volume group
+
+
+`lvcreate` - Create a logical volume
+
+
+`lvextend` - Extend a logical volume
+
 ## 7. Network Management
 
 > Network management, connection diagnosis and data transmission.
@@ -228,6 +297,8 @@ This is a categorized command list with simple explainations
 `rsync` - File sync and backup
 
 `hostnamectl` - Host name management
+
+`ufw` - Uncomplicated Firewall management
 
 ## 8. Package Management
 
