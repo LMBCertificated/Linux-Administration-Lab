@@ -1,6 +1,6 @@
 # Kernel Modules
 
-## 1. What is Kernel modules
+## 1. What is Kernel Modules
 
 Kernel modules are a important thing in linux Kernel, it **allow** not to compile the whole kernel, even not to reboot, **dynamically** load or unload Kernel functions.
 
@@ -35,7 +35,7 @@ For example:
 
 Those modules can be loaded while system is running.
 
-## 2. Where does modules saved
+## 2. Where are Modules Saved
 
 Usually, modules are saved at:
 
@@ -78,9 +78,9 @@ In the modern Linux could also see `.ko.xz`, `.ko.zst` and other compression for
 
 *Attention*: The version folder must be same with the current kernel version(`uname -r`)
 
-## 3. How to manage modules
+## 3. How to Manage Modules
 
-### 3.1 List loaded modules
+### 3.1 List Loaded Modules
 
 ```bash
 lsmod
@@ -103,7 +103,7 @@ So you can also:
 cat /proc/modules
 ```
 
-### 3.2 Load module
+### 3.2 Load Module
 
 ```bash
 sudo modprobe module_name
@@ -136,7 +136,7 @@ Differences:
 |`modprobe`|Automatically dependencies|
 |`insmod`|Directly plug in the designated module and don't process with dependencies|
 
-### 3.3 Unload module
+### 3.3 Unload Module
 
 ```bash
 sudo modprobe -r module_name
@@ -155,7 +155,7 @@ Differences is similar to load:
 
 *Attention*: Modules in use usually can't be unloaded directly
 
-### 3.4 See module info
+### 3.4 See Module Info
 
 ```bash
 modinfo i915
@@ -174,6 +174,22 @@ If only wanted to see parameters:
 
 ```bash
 modinfo -p i915
+```
+
+### 3.5 Installing New Modules
+
+```bash
+sudo install -m 644 example.ko /lib/modules/$(uname -r)/updates/example.ko
+```
+
+*Attention*: Arch Linux and other distributions that use usr-merge, use `/usr/lib/modules/$(uname -r)/updates/`.
+
+*Attention*: Distributions that use GNU coreutils can use `install` command. Other distributions which doesn't use GNU coreutils (e.g. busybox) may have different behavior.
+
+and update module dependencies:
+
+```bash
+sudo depmod -a
 ```
 
 ## 4. Module Dependencies
