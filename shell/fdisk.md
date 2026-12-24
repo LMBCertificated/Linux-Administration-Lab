@@ -1,1 +1,1 @@
-administration/storage-management/fdisk.md
+../administration/storage-management/fdisk.md
