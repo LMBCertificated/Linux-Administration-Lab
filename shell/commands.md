@@ -207,7 +207,9 @@ This is a categorized command list with simple explainations
 
 > Disk partitioning, filesystem creation and mount.
 
-`fdisk` - Disk partition management
+`fdisk` - Disk partition management for MBR table
+
+`gdisk` - Disk partition management for GPT table
 
 `parted` - Partition management
 
