@@ -4,24 +4,26 @@ This is a categorized command list with simple explainations
 
 ## Table of Contents
 
-- 1. File and Folder Management
-- 2. File Content Processing
-- 3. User and Permission Management
-- 4. System Information and Monitoring
-- 5. Process Management
-- 6. Disk and Filesystem
-- 7. Network Management
-- 8. Package Management
-- 9. Shell and Command Interpretation
-- 10. Service and Boot Management
-- 11. Logging and Troubleshooting
-- 12. Documentation and Help
+- 1. [File and Folder Management](#1)
+- 2. [File Content Processing](#2)
+- 3. [User and Permission Management](#3)
+- 4. [System Information and Monitoring](#4)
+- 5. [Process Management](#5)
+- 6. [Disk and Filesystem](#6)
+- 7. [Network Management](#7)
+- 8. [Package Management](#8)
+- 9. [Shell and Command Interpretation](#9)
+- 10. [Service and Boot Management](#10)
+- 11. [Logging and Troubleshooting](#11)
+- 12. [Documentation and Help](#12)
 
 ## Legend
 
 > Category introduce
 
 `command` - Explainations
+
+<a id ="1"></a>
 
 ## 1. File and Folder Management
 
@@ -43,11 +45,47 @@ This is a categorized command list with simple explainations
 
 `rm` - Remove file
 
-`find` - Find file
+`find` - Find file in realtime
+
+`locate` - Fild file based on generated directory tree
 
 `tree` - Directory tree
 
+`ln` - Create symlink
+
 `install` - Copy files and set attributes or permissions
+
+`gzip` - Gzip compression
+
+`gunzip` - Gzip extration
+
+`zcat` - Output extracted GZip content as stdout
+
+`bzip2` - BZip2 compression
+
+`bunzip2` - BZip2 extraction
+
+`bzcat` - Output extracted BZip2 content as stdout
+
+`xz` - XZ compression
+
+`unxz` - XZ extraction
+
+`xzcat` - Output extracted XZ content as stdout
+
+`zip` - Zip compression
+
+`unzip` - Zip extraction
+
+`7z` - 7Z compression / extraction
+
+`cpio` - Archive file or get file from archive
+
+`tar` - Archive file or get file from archive
+
+`dd` - Copy and convert data at the byte level
+
+<a id="2"></a>
 
 ## 2. File Content Processing
 
@@ -85,6 +123,8 @@ This is a categorized command list with simple explainations
 
 `tr` - Character transforming
 
+<a id="3"></a>
+
 ## 3. User and Permission Management
 
 > User, group and file permission management.
@@ -114,6 +154,10 @@ This is a categorized command list with simple explainations
 `sudo` - Run command with root superuser
 
 `su` - Change user
+
+`umask` - Control the new created file's default permission, **permission = requested & ~umask**
+
+<a id="4"></a>
 
 ## 4. System Information and Monitoring
 
@@ -175,6 +219,8 @@ This is a categorized command list with simple explainations
 
 `modinfo` - Display kernel module information
 
+<a id="5"></a>
+
 ## 5. Process Management
 
 > Manage running processes.
@@ -202,6 +248,8 @@ This is a categorized command list with simple explainations
 `fg` - Run process in foreground
 
 `nohup` - Ignore SIGHUP signal (terminal close, ssh disconnect)
+
+<a id="6"></a>
 
 ## 6. Disk and Filesystem
 
@@ -243,6 +291,8 @@ This is a categorized command list with simple explainations
 
 `tune2fs` - Modify filesystem parameters
 
+`dd` - Copy and convert data at the byte level
+
 ### LVM
 
 `pvs` - Display physical volumes
@@ -276,6 +326,8 @@ This is a categorized command list with simple explainations
 `xfs_info` - Display information about a mounted filesystem, including the block sizes and sector sizes, as well as label and UUID information
 
 `xfs_repair` - Repair corrupted or damaged XFS filesystems
+
+<a id="7"></a>
 
 ## 7. Network Management
 
@@ -317,6 +369,8 @@ This is a categorized command list with simple explainations
 
 `iptables` - Old Netfiler firewall tool
 
+<a id="8"></a>
+
 ## 8. Package Management
 
 > Install, update, uninstall applications.
@@ -347,6 +401,8 @@ This is a categorized command list with simple explainations
 
 `npm`
 
+<a id="9"></a>
+
 ## 9. Shell and Command Interpretation
 
 > Shell environemnt, variables, command run and scripts.
@@ -363,7 +419,9 @@ This is a categorized command list with simple explainations
 
 `alias` - Create command alias
 
-`type` - Judge file type
+`unalias` - Delete command alias
+
+`type` - Find source file / alias of a command
 
 `which` - Find executable file by command
 
@@ -393,6 +451,8 @@ This is a categorized command list with simple explainations
 
 `while` - Loop
 
+<a id="10"></a>
+
 ## 10. Service and Boot Management
 
 > Systemd system.
@@ -408,6 +468,8 @@ This is a categorized command list with simple explainations
 `timedatectl` - Time and time zone management
 
 `hostnamectl` - Host name management
+
+<a id="11"></a>
 
 ## 11. Logging and Troubleshooting
 
@@ -430,6 +492,8 @@ This is a categorized command list with simple explainations
 `stat` - Examine file status
 
 `file` - Judge file type
+
+<a id="12"></a>
 
 ## 12. Documation and Help
 
