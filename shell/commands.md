@@ -215,7 +215,7 @@ This is a categorized command list with simple explainations
 
 `mkfs` - Create filesystem (format disk)
 
-`fsck` - Check filesystem
+`fsck` - Examine filesystem of a disk
 
 `mount` - Mount filesystem
 
@@ -230,6 +230,20 @@ This is a categorized command list with simple explainations
 `swapon` - Enable swap
 
 `swapoff` - Disable swap
+
+`chattr` - Change file attributes on the filesystem
+
+`debugfs` - Manually view and modify the filesystem structure, such as undeleting a file or extracting a corrupted file
+
+`dumpe2fs` - Display block and superblock group information
+
+`e2label` - Change the label on the filesystem
+
+`resize2fs` - Expand or shrink a filesystem
+
+`tune2fs` - Modify filesystem parameters
+
+### LVM
 
 `pvs` - Display physical volumes
 
@@ -250,6 +264,18 @@ This is a categorized command list with simple explainations
 `lvcreate` - Create a logical volume
 
 `lvextend` - Extend a logical volume
+
+### XFS
+
+`xfs_admin` - Display or change filesystem parameters such as the label or UUID assigned
+
+`xfs_db` - Examine and debug an XFS filesystem
+
+`xfs_fsr` - Improve the organization of mounted filesystems
+
+`xfs_info` - Display information about a mounted filesystem, including the block sizes and sector sizes, as well as label and UUID information
+
+`xfs_repair` - Repair corrupted or damaged XFS filesystems
 
 ## 7. Network Management
 
