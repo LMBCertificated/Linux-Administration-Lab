@@ -469,6 +469,12 @@ This is a categorized command list with simple explainations
 
 `hostnamectl` - Host name management
 
+`poweroff` - Poweroff the PC
+
+`reboot` - Restart the PC
+
+`shutdown` - Poweroff the PC
+
 <a id="11"></a>
 
 ## 11. Logging and Troubleshooting
