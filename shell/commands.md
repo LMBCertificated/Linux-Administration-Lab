@@ -173,6 +173,8 @@ This is a categorized command list with simple explainations
 
 > Examine system hardware, kernel, resources usage.
 
+`date` - Show current time
+
 `uname` - Kernel information
 
 `hostname` - Host name information
