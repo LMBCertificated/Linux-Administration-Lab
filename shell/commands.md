@@ -387,6 +387,20 @@ This is a categorized command list with simple explainations
 
 `iptables` - Old Netfiler firewall tool
 
+### Service Discovery (mDNS)
+
+`avahi-browse` - Browse and discover mDNS / DNS-SD services
+
+`avahi-resolve` - Resolve mDNS hostnames to IP address
+
+`avahi-publish` - Publish services or hostnames via mDNS
+
+`avahi-daemon` - Avahi mDNS / DNS-SD daemon
+
+`avahi-resolve-host-name` - Resolve a hostname using Avahi
+
+`avahi-resolve-address` - Resoulve an IP address to a hostname using Avahi
+
 <a id="8"></a>
 
 ## 8. Package Management
@@ -479,7 +493,7 @@ This is a categorized command list with simple explainations
 
 [Back to Top](#top)
 
-> Systemd system.
+> System services
 
 `systemctl` - System services management
 
@@ -498,6 +512,18 @@ This is a categorized command list with simple explainations
 `reboot` - Restart the PC
 
 `shutdown` - Poweroff the PC
+
+`lp` - CUPS printing service
+
+`lpstat` - CUPS printing status
+
+`lpinfo` - CUPS printer infos
+
+`lpadmin` - CUPS administration
+
+`cancel` - CUPS printing cancellation
+
+`cupsctl` - CUPS service management
 
 <a id="11"></a>
 
