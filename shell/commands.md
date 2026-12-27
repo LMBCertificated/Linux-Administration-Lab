@@ -1,3 +1,5 @@
+<a id="top"></a>
+
 # Basic Commands List
 
 This is a categorized command list with simple explainations
@@ -26,6 +28,8 @@ This is a categorized command list with simple explainations
 <a id ="1"></a>
 
 ## 1. File and Folder Management
+
+[Back to Top](#top)
 
 > Create, delete, duplicate, move and find file and folder.
 
@@ -89,6 +93,8 @@ This is a categorized command list with simple explainations
 
 ## 2. File Content Processing
 
+[Back to Top](#top)
+
 > Examine, edit and process file contents.
 
 `cat` - Output file contents
@@ -127,6 +133,8 @@ This is a categorized command list with simple explainations
 
 ## 3. User and Permission Management
 
+[Back to Top](#top)
+
 > User, group and file permission management.
 
 `whoami` - Output current user
@@ -160,6 +168,8 @@ This is a categorized command list with simple explainations
 <a id="4"></a>
 
 ## 4. System Information and Monitoring
+
+[Back to Top](#top)
 
 > Examine system hardware, kernel, resources usage.
 
@@ -223,6 +233,8 @@ This is a categorized command list with simple explainations
 
 ## 5. Process Management
 
+[Back to Top](#top)
+
 > Manage running processes.
 
 `ps` - Examine processes
@@ -252,6 +264,8 @@ This is a categorized command list with simple explainations
 <a id="6"></a>
 
 ## 6. Disk and Filesystem
+
+[Back to Top](#top)
 
 > Disk partitioning, filesystem creation and mount.
 
@@ -331,6 +345,8 @@ This is a categorized command list with simple explainations
 
 ## 7. Network Management
 
+[Back to Top](#top)
+
 > Network management, connection diagnosis and data transmission.
 
 `ip` - Network port, address and routing management
@@ -373,6 +389,8 @@ This is a categorized command list with simple explainations
 
 ## 8. Package Management
 
+[Back to Top](#top)
+
 > Install, update, uninstall applications.
 
 ### Debian/Ubuntu
@@ -404,6 +422,8 @@ This is a categorized command list with simple explainations
 <a id="9"></a>
 
 ## 9. Shell and Command Interpretation
+
+[Back to Top](#top)
 
 > Shell environemnt, variables, command run and scripts.
 
@@ -455,6 +475,8 @@ This is a categorized command list with simple explainations
 
 ## 10. Service and Boot Management
 
+[Back to Top](#top)
+
 > Systemd system.
 
 `systemctl` - System services management
@@ -479,6 +501,8 @@ This is a categorized command list with simple explainations
 
 ## 11. Logging and Troubleshooting
 
+[Back to Top](#top)
+
 > Troubleshooting and system running status analyze.
 
 `journalctl` - Examine systemd logs
@@ -502,6 +526,8 @@ This is a categorized command list with simple explainations
 <a id="12"></a>
 
 ## 12. Documation and Help
+
+[Back to Top](#top)
 
 > The built-in documentations of Linux.
 
