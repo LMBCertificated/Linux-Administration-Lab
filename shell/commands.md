@@ -6,18 +6,18 @@ This is a categorized command list with simple explainations
 
 ## Table of Contents
 
-- 1. [File and Folder Management](#1)
-- 2. [File Content Processing](#2)
-- 3. [User and Permission Management](#3)
-- 4. [System Information and Monitoring](#4)
-- 5. [Process Management](#5)
-- 6. [Disk and Filesystem](#6)
-- 7. [Network Management](#7)
-- 8. [Package Management](#8)
-- 9. [Shell and Command Interpretation](#9)
-- 10. [Service and Boot Management](#10)
-- 11. [Logging and Troubleshooting](#11)
-- 12. [Documentation and Help](#12)
+- [1. File and Folder Management](#1)
+- [2. File Content Processing](#2)
+- [3. User and Permission Management](#3)
+- [4. System Information and Monitoring](#4)
+- [5. Process Management](#5)
+- [6. Disk and Filesystem](#6)
+- [7. Network Management](#7)
+- [8. Package Management](#8)
+- [9. Shell and Command Interpretation](#9)
+- [10. Service and Boot Management](#10)
+- [11. Logging and Troubleshooting](#11)
+- [12. Documentation and Help](#12)
 
 ## Legend
 
