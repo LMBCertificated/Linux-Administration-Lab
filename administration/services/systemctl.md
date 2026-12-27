@@ -222,3 +222,11 @@ sudo systemctl enable myserver
 ```
 
 after changing file, remember to run `daemon-reload` and `restart`
+
+## Useful Targets
+
+|Name|Description|
+|:-|:-|
+|`graphical.target`|Provides multiple users access to the system via local terminals and/or through the network. Graphical user interface (GUI) access is offered.|
+|`multi-user.target`|Provides multiple users access to the system via local terminals and/or through the network. No GUI access is offered.|
+|`runleveln.target`|Provides backward compatibility to SysVinit systems, where n is set to 1–5 for the desired SysV runlevel equivalence.|
