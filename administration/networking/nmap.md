@@ -6,7 +6,7 @@
 - United Kingdom of Great Britain and Northern Ireland: [Computer Misuse Act 1990](https://www.legislation.gov.uk/ukpga/1990/18/contents)
 - European Union: [Directive 2013/40/EU](https://eur-lex.europa.eu/eli/dir/2013/40/oj/eng)
 
-Nmap is a very classic internet of Linux, used for internet discoveration, port scanning, service identication and network safety analyzing.
+Nmap is a very classic network scanning tool of Linux, used for internet discoveration, port scanning, service identication and network safety analyzing.
 
 ## How to Use Nmap
 
