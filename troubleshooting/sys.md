@@ -1,1 +1,3 @@
-kernel/interfaces/sys.md
+Link
+
+[sys.md](../kernel/interfaces/sys.md)

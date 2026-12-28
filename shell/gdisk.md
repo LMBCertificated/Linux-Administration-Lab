@@ -1,1 +1,3 @@
-../administration/storage-management/gdisk.md
+Link
+
+[gdisk.md](../administration/storage-management/gdisk.md)

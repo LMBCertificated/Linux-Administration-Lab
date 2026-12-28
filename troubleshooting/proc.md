@@ -1,1 +1,3 @@
-kernel/interfaces/proc.md
+Link
+
+[proc.md](../kernel/interfaces/proc.md)

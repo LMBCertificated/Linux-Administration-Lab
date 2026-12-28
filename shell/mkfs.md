@@ -1,1 +1,3 @@
-../administration/storage-management/mkfs.md
+Link
+
+[mkfs.md](../administration/storage-management/mkfs.md)
