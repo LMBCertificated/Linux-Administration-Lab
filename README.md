@@ -11,3 +11,11 @@ This is a repository of my linux studying notes, created by myself and ChatGPT.
 This project is licensed under the GNU General Public License v3.0 only.
 
 See [LICENSE](./LICENSE) for the full license text
+
+## AI and Text/Data Mining Policy
+
+AI-assisted development is permitted.
+
+Unauthorized AI model training and systematic dataset collection are not permitted.
+
+See [AI_USAGE_POLICY](./AI_USAGE_POLICY.md)
