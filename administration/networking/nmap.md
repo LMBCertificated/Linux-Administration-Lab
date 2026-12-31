@@ -5,6 +5,7 @@
 - United States of America: [Computer Fraud and Abuse Act (CFAA)](https://www.justice.gov/jm/jm-9-48000-computer-fraud)
 - United Kingdom of Great Britain and Northern Ireland: [Computer Misuse Act 1990](https://www.legislation.gov.uk/ukpga/1990/18/contents)
 - European Union: [Directive 2013/40/EU](https://eur-lex.europa.eu/eli/dir/2013/40/oj/eng)
+- People's Republic of China: [Cybersecurity Law of the People's Republic of China](https://www.cac.gov.cn/2025-12/29/c_1768735112911946.htm)
 
 Nmap is a very classic network scanning tool of Linux, used for internet discoveration, port scanning, service identication and network safety analyzing.
 
@@ -141,4 +142,4 @@ sudo nmap -sV -O 192.168.1.1
 |`unfiltered`|Port is able to reach, but can't know open or close|
 |`open\|filtered`|Can't know open or filtered|
 
-*Attention*: Scan only the devices that you're allowed.
+*Attention*: Scan only the devices that you're allowed to.
