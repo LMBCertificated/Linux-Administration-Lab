@@ -188,6 +188,8 @@ apt-mark showhold
 
 ## APT and dpkg
 
+[dpkg.md](./dpkg.md)
+
 Those 2 tools always show together.
 
 - APT:
